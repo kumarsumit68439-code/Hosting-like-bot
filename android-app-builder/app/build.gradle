@@ -1,0 +1,28 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.example.appbuilder'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.example.appbuilder'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'com.google.firebase:firebase-auth:23.0.0'
+    implementation 'com.google.firebase:firebase-database:21.0.0'
+    implementation 'com.google.firebase:firebase-storage:21.0.0'
+    implementation 'com.android.tools.build:aapt2:8.5.2-11315950'
+    implementation 'com.android.tools:r8:8.5.35'
+    implementation 'org.eclipse.jdt.core.compiler:ecj:4.6.1'
+    implementation 'com.android:apksig:8.5.2'
+}
